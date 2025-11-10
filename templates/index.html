@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Головна — Повідомлення</title>
+  <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+  <link rel="icon" href="/static/logo.png">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="container">
+    <img class="logo" src="/static/logo.png" alt="logo">
+    <h1>Простий вебдодаток (HTTP + UDP + MongoDB)</h1>
+  </header>
+
+  <main class="container">
+    <p>Це демо без фреймворків. HTTP-сервер працює на <code>порті 3000</code>, Socket UDP — на <code>порті 5000</code>.</p>
+    <p>Спробуйте надіслати повідомлення на сторінці <a href="/message">message.html</a>.</p>
+    <p>Після відправки форма пересилає дані через UDP-сокет до Socket-сервера, який зберігає їх у MongoDB.</p>
+
+    <div class="card">
+      <h2>Швидка перевірка</h2>
+      <ol>
+        <li>Відкрийте <a href="/message">/message</a> і заповніть форму.</li>
+        <li>Після відправки має бути редірект на цю сторінку з <code>?sent=1</code>.</li>
+        <li>Переконайтесь, що запис з'явився у MongoDB (колекція <code>messages</code>) і дублюється у <code>storage/data.json</code>.</li>
+      </ol>
+    </div>
+  </main>
+
+  <footer class="container">
+    <small>&copy; 2025 — Навчальний приклад.</small>
+  </footer>
+</body>
+</html>

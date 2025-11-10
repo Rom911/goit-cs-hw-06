@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Надіслати повідомлення</title>
+  <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+  <link rel="icon" href="/static/logo.png">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="container">
+    <a href="/"><img class="logo" src="/static/logo.png" alt="logo"></a>
+    <h1>Надіслати повідомлення</h1>
+  </header>
+
+  <main class="container">
+    <form method="post" action="/message" class="card">
+      <label for="username">Ваше ім'я:</label>
+      <input id="username" name="username" type="text" required placeholder="Ваше ім'я">
+
+      <label for="message">Повідомлення:</label>
+      <textarea id="message" name="message" rows="4" required placeholder="Ваше повідомлення"></textarea>
+
+      <button type="submit">Надіслати</button>
+    </form>
+  </main>
+
+  <footer class="container">
+    <small><a href="/">← На головну</a></small>
+  </footer>
+</body>
+</html>
